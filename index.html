@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🌐 LexNova LegalTech</title>
+  <link rel="icon" href="c:\Users\edube\Downloads\logo sin fondo legal.png" type="image/png" />
+  <style>
+    /* Reset básico */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f8f9fa;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0a2540, #0078d7);
+      color: white;
+      text-align: center;
+      padding: 4rem 1rem;
+    }
+
+    header img {
+      width: 80px;
+      margin-bottom: 1rem;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    .btn-whatsapp {
+      display: inline-block;
+      background: #25d366;
+      color: white;
+      padding: 0.7rem 1.5rem;
+      border-radius: 50px;
+      text-decoration: none;
+      margin-top: 1rem;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn-whatsapp:hover {
+      background: #1da851;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: 3rem auto;
+      padding: 0 1rem;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+      color: #0a2540;
+    }
+
+    .servicios {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 2rem;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      color: #0078d7;
+      margin-bottom: 0.5rem;
+    }
+
+    form {
+      background: white;
+      border-radius: 12px;
+      padding: 2rem;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    form input,
+    form textarea {
+      width: 100%;
+      padding: 0.8rem;
+      margin-bottom: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 1rem;
+    }
+
+    form button {
+      display: block;
+      width: 100%;
+      background: #0078d7;
+      color: white;
+      padding: 0.8rem;
+      border: none;
+      border-radius: 6px;
+      font-size: 1.1rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    form button:hover {
+      background: #005fa3;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      background: #0a2540;
+      color: white;
+      font-size: 0.9rem;
+      margin-top: 3rem;
+    }
+
+    footer a {
+      color: #25d366;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Encabezado -->
+  <header>
+    <img src="c:\Users\edube\Downloads\logo sin fondo legal.png" alt="Derecho Digital" />
+    <h1>LexNova LegalTech</h1>
+    <p>Innovación Jurídica para Empresas Digitales</p>
+    <a class="btn-whatsapp" href="https://wa.me/527711009344" target="_blank">Contáctanos</a>
+  </header>
+
+  <!-- Sección de servicios -->
+  <section id="servicios">
+    <h2>Nuestros Servicios</h2>
+    <div class="servicios">
+      <div class="card">
+        <h3> - Cumplimiento Legal Digital</h3>
+        <p>Implementamos estrategias legales para que tu empresa cumpla con la normativa tecnológica y fiscal.</p>
+      </div>
+      <div class="card">
+        <h3>Contratos Inteligentes</h3>
+        <p>Redacción y automatización de contratos adaptados a startups y negocios digitales.</p>
+      </div>
+      <div class="card">
+        <h3>Defensa y Consultoría Laboral</h3>
+        <p>Protege tu empresa frente a inspecciones o sanciones laborales y fiscales.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección de contacto -->
+  <section id="contacto">
+    <h2>Contáctanos</h2>
+    <p style="text-align:center; margin-bottom:1rem;">
+      ¿Tienes dudas o necesitas una asesoría personalizada? Escríbenos y te responderemos pronto.
+    </p>
+    <form action="https://formspree.io/f/xzzjnepo" method="POST">
+      <input type="text" name="nombre" placeholder="Nombre" required />
+      <input type="email" name="email" placeholder="Correo electrónico" required />
+      <textarea name="mensaje" rows="5" placeholder="Mensaje" required></textarea>
+      <button type="submit">Enviar mensaje</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p><a href="mailto:derechoempresarialenlinea@outlook.com">derechoempresarialenlinea@outlook.com</a></p>
+    <p>WhatsApp: <a href="https://wa.me/527711009344" target="_blank">771 100 9344</a></p>
+    <p>© 2025 LexNova LegalTech — Innovación Jurídica para Empresas Digitales 🌐</p>
+  </footer>
+
+</body>
+</html>
